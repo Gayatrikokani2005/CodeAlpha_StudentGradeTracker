@@ -1,4 +1,4 @@
-# Student Grade Tracker (Java)
+ CodeAlpha_StudentGradeTracker (Java)
 
 ## Description
 A console-based Java application that manages student records and
